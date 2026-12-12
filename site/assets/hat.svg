@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" width="72" height="48">
+<title>ACEEE</title><g transform="rotate(-14 36 26)" stroke="#182e36" stroke-width="2.2" stroke-linejoin="round">
+<path d="M3 28C6 21 19 19 36 19S67 22 69 28V31C68 38 54 42 35 42S3 38 3 31Z" fill="#cb782b"/>
+<ellipse cx="36" cy="28" rx="33" ry="11.5" fill="#f7bf46"/>
+<path d="M16 28C16 12 22 4 36 4S56 14 56 28C46 33 26 33 16 28Z" fill="#ffcc58"/>
+<path d="M16 28 17 20C27 24 46 24 55 20L56 28C47 33 25 33 16 28Z" fill="#d94530"/>
+<path d="M27 10 24 14M32 9l-2 4m10-2-2 4m10-2 2 4M8 29l4-2m-1 6 3-2m6 4 2-2m31 2 2-2m5-2 3-2" stroke-width="1.6" stroke-linecap="round" stroke="#a66524" fill="none"/>
+</g></svg>
