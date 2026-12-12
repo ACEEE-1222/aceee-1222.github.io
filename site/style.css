@@ -530,7 +530,7 @@ h1 span {
 .signature {
   display: block;
   font:
-    575 clamp(23px, 2vw, 29px)/1.1 Caveat,
+    575 clamp(23px, 2vw, 29px) / 1.1 Caveat,
     cursive;
   text-align: right;
   padding: 4.1% 5% 5.1% 0;
@@ -821,12 +821,12 @@ blockquote {
   margin-left: -5px;
 }
 blockquote p[lang="en"] {
-  font: 560 clamp(46px, 4.5vw, 68px)/1.02 var(--serif);
+  font: 560 clamp(46px, 4.5vw, 68px) / 1.02 var(--serif);
   letter-spacing: -0.05em;
 }
 blockquote p[lang="zh-CN"] {
   margin: 12px 0 20px;
-  font: 500 clamp(20px, 1.75vw, 27px)/1.48 var(--hand);
+  font: 500 clamp(20px, 1.75vw, 27px) / 1.48 var(--hand);
   letter-spacing: 0.03em;
 }
 cite {
